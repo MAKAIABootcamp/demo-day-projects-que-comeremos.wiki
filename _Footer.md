@@ -3,4 +3,4 @@
 "Si no sabes que elegir, ¿Qué comeremos hoy? Es la opción a seguir".
 
 
-!https://res.cloudinary.com/dpssc03mq/image/upload/v1670178063/logo_uwtvtc.jpg!
+![](https://res.cloudinary.com/dpssc03mq/image/upload/v1670178063/logo_uwtvtc.jpg)
