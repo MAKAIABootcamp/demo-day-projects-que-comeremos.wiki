@@ -10,3 +10,4 @@
 * [Material UI](https://mui.com/)
 * [React Router Dom](https://reactrouter.com/en/6.4.5/docs/en/v6/getting-started/overview)
 * [Git](https://git-scm.com/)
+* [Javascript](https://www.javascript.com/)
