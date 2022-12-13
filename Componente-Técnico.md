@@ -1,1 +1,12 @@
 ## Tecnologías y Herramientas implementadas
+* [React](https://es.reactjs.org/)
+* [Github](https://github.com/)
+* [React redux](https://react-redux.js.org/)
+* [React Bootstrap](https://react-bootstrap.github.io/)
+* [Preprocesador Sass](https://sass-lang.com/)
+* [Sweetalert2](https://sweetalert2.github.io/)
+* [Firebase](https://firebase.google.com/?hl=es)
+* [Firestore](https://firebase.google.com/docs/firestore)
+* [Material UI](https://mui.com/)
+* [React Router Dom](https://reactrouter.com/en/6.4.5/docs/en/v6/getting-started/overview)
+* [Git](https://git-scm.com/)
